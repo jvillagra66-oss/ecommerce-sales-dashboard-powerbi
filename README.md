@@ -85,20 +85,12 @@ https://github.com/jvillagra66-oss/ecommerce-sales-dashboard-powerbi/issues/1#is
 
 ---
 
-## 🔗 Proyectos relacionados
-
-📦 **[Dashboard Distribución Nacional Argentina](https://github.com/jvillagra66-oss/dashboard-distribucion-nacional)**
-Sistema de análisis logístico con mapa interactivo y KPIs de SLA
-
-🤖 **[Sistema ML Predicción de Fallos — Última Milla](https://github.com/jvillagra66-oss/sistema-prediccion-fallos-ultima-milla)**
-Machine Learning aplicado a predicción de fallos logísticos
-
 ---
 
 ## 👤 Autor
 
 **Jorge Matias**  
-Supply Chain Data Analyst | Power BI | Python & ML | SAP | GIS  
+Data Analyst | Power BI 
 🇦🇷 Argentina | Open to remote opportunities  
-[GitHub](https://github.com/jvillagra66-oss)
+
 
